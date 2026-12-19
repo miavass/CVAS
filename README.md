@@ -1,6 +1,6 @@
 # CVAS — Immigrant Health Symposium website
 
-Static site for Community Voices for Asylum Seekers (CEPAR, Tufts University).
+Static site for Community Voices and Advocacy Symposium (CEPAR, Tufts University).
 No framework, no build step, no dependencies. Open the files, edit them, push.
 
 ---
